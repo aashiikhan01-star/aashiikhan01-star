@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Ayesha Khan 👋
 
-<!--
-**aashiikhan01-star/aashiikhan01-star** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Engineering Student | Aspiring Developer
 
-Here are some ideas to get you started:
+I'm a Software Engineering student at Aptech, passionate about technology, web development, and continuous learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Skills & Technologies
+- HTML & CSS
+- JavaScript
+- PHP
+- Laravel
+- WordPress
+- MySQL & SQL Server
+- Git & GitHub
+
+### 🌱 Currently Learning
+- Programming Fundamentals
+- Cyber Security Fundamentals
+
+### 🎯 Goals
+- Build practical projects
+- Improve my programming skills
+- Explore new technologies
+- Grow as a Software Engineer
+
+### 🤝 Connect with Me
+- [LinkedIn](https://www.linkedin.com/in/ayesha-khan-4568753bb)
+
+*Learning, building, and growing every day.*
